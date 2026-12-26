@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Arunika Gudipalli 👋</h1>
-<h3 align="center">Pre-Final Year CSE Student · AI Systems · Full-Stack · Cloud</h3>
+<h3 align="center">Final Year CSE Student · AI Systems · Full-Stack · Cloud</h3>
 <p align="center">
   <a href="https://linkedin.com/in/arunika-gudipalli"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white"/></a>
   <a href="mailto:arunika789@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=flat&logo=gmail&logoColor=white"/></a>
